@@ -6,25 +6,25 @@ packages:
 catalogMode: prefer
 
 catalog:
-  blume: 2.2.6
+  blume: 2.2.7
   unified: ^11.0.5
   remark-gfm: ^4.0.1
   remark-parse: ^11.0.0
   remark-mdx: ^3.1.1
-  "@tailwindcss/vite": ^4.3.1
-  tailwindcss: ^4.3.1
-  "@tanstack/react-start": 1.169.4
+  "@tailwindcss/vite": ^4.3.5
+  tailwindcss: ^4.3.5
+  "@tanstack/react-start": 1.170.1
   react: 19.3.1
   react-dom: 19.3.1
-  "@types/react": ^19.2.0
+  "@types/react": ^19.3.3
   "@types/react-dom": ^19.2.0
-  "@vitejs/plugin-react": ^6.0.0
+  "@vitejs/plugin-react": ^6.3.1
   "@capawesome/capacitor-google-sign-in": 0.1.4
 
   "@capacitor/local-notifications": 8.3.1
-  "@capacitor-firebase/messaging": 8.5.2
+  "@capacitor-firebase/messaging": 8.7.0
   "@capawesome/capacitor-badge": 8.0.4
-  "@capgo/camera-preview": 8.14.2
+  "@capgo/camera-preview": 8.15.8
   "@capacitor-community/file-opener": 8.0.1
   "@capacitor/android": ^8.5.3
   "@capacitor/app-launcher": 8.0.1
@@ -38,27 +38,27 @@ catalog:
   "@capacitor/ios": ^8.5.3
   "@capacitor/splash-screen": ^8.0.2
   "@capawesome/capacitor-file-picker": 8.1.1
-  "@effect/platform-node": ^4.0.6
-  "@effect/tsgo": ^0.59.0
-  "@effect/vitest": ^4.0.6
-  "@tanstack/react-router": 1.170.46
+  "@effect/platform-node": ^4.2.1
+  "@effect/tsgo": ^0.76.0
+  "@effect/vitest": ^4.2.1
+  "@tanstack/react-router": 1.171.0
   "@types/node": ^24
   "@types/semver": ^7.8.0
-  effect: ^4.0.6
-  oxfmt: ^0.75.0
+  effect: ^4.2.1
+  oxfmt: ^0.82.0
   # @effect/tsgo 0.59 patches oxlint bindings only up to 1.89.
-  oxlint: ~1.89.0
-  oxlint-tsgolint: ^7.0.2005
-  semver: ^7.8.5
-  sharp: ^0.35.5
+  oxlint: ~1.97.0
+  oxlint-tsgolint: ^7.0.2009
+  semver: ^7.8.6
+  sharp: ^0.35.6
   typescript: ^7.0.2
-  ultracite: 8.1.0
+  ultracite: 8.3.2
   vite: npm:@voidzero-dev/vite-plus-core@1.4.0
-  vite-plus: 1.4.0
-  vitest: 5.0.5
-  "@babel/parser": 8.0.8
-  "@babel/types": 8.0.8
-  ignore: ^7.0.14
+  vite-plus: 1.9.0
+  vitest: 5.1.2
+  "@babel/parser": 8.1.5
+  "@babel/types": 8.1.5
+  ignore: ^7.0.17
   yaml: ^2.9.1
   svgo: ^4.1.0
 overrides:
